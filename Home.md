@@ -18,7 +18,7 @@ For more information, we have blogs! ✍️
 ## Getting Started 📍 
 Coming Soon! 
 
-## Contributing 💌 
+## [Contributing to the Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/Contributing) 💌 
 A guide to submitting open-source intelligence contributions, bug requests, feature requests, and new emulation plans (or suggestions).
 
 ## Frequently asked questions ❓❓ ❓  
