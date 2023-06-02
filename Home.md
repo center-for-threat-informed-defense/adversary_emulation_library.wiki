@@ -15,6 +15,8 @@ For more information, we have blogs! ✍️
 📓 [Adversary Emulation Library](https://medium.com/mitre-engenuity/introducing-the-all-new-adversary-emulation-plan-library-234b1d543f6b) 
 📔 [Micro Emulation Plans](https://medium.com/mitre-engenuity/ahhh-this-emulation-is-just-right-introducing-micro-emulation-plans-7bf4c26451d3)
 
+<br/>
+
 ## [Getting Started](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/Getting-Started) 📍 
 Coming Soon! 
 
