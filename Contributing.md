@@ -1,22 +1,24 @@
-## Getting Started
-You can help contribute to the [OceanLotus](https://attack.mitre.org/groups/G0050/) adversary emulation plan. Specifically, we need new macOS and Linux techniques since there is a lack of publicly available threat intel for techniques used against those platforms. This leads to gaps in the knowledge base that you can help fill.
+## Contributing
 
-If you have additional techniques, know about variations on one already covered, have examples of techniques in use, or have other relevant information, then we would like to hear from you!
+Submit an issue 🎫 
 
-A new [OceanLotus](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/oceanLotus) branch has been created for this request for information (RFI). Below is a submission template and example of what we're looking for. To create a submission, use `link TBD`
+We use Github issues to track the following:
 
-## Submission Template
+* Bug reports, including broken atomic tests
+* New feature requests
+* Requests for updates or changes
 
-### Include the following information: 
-* Name: macOS Backdoor
-* Tactic: Defense Evasion
-* Platform (macOS or Linux): macOS
-* Required Permissions (user, admin): Admin
-* Technique: Hide Artifacts
-* Sub-techniques: Hidden Files and Directories
-* Data Source(s): https://www.welivesecurity.com/2019/04/09/oceanlotus-macos-malware-update/
-* Description: 2019 update on the macOS backdoor
-* Log source: not specified
-* Detection: ESET
-* Detection logic (AND, OR, etc.): not specified
+View the list of current issues [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues). 
 
+Coming soon..... 🎥 
+
+- Submit an open-source intelligence contribution
+- Open a pull request 
+- Designing Emulation plans
+- Understanding our Repo
+     - Directory Structure
+     - Plug-ins
+     - Testing
+
+
+NOTE: We are working on what this process looks like, please check back regularly here to see what's changed. Also, we would 😻 feedback on what we are doing well and what could be less painful 🧯. 
