@@ -18,7 +18,7 @@ For more information, we have blogs! ✍️
 ## Getting Started 📍 
 Coming Soon! 
 
-## Contributing to the Adversary Emulation Library 💌 
+## Contributing 💌 
 A guide to submitting open-source intelligence contributions, bug requests, feature requests, and new emulation plans (or suggestions).
 
 ## Frequently asked questions ❓❓ ❓  
