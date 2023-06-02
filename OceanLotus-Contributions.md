@@ -7,11 +7,16 @@ A new [OceanLotus](https://github.com/center-for-threat-informed-defense/adversa
 
 ## Submission Template
 
-### Name: Provide the name of your contribution along with the link to the original source.
-
 ### Include the following information: 
-1. Analytic schema (Sigma, Splunk, Elastic, etc.)
-2. Source (macOS file event, etc.)
-3. Detection
-4. Detection logic (AND, OR, etc.)
+* Name: macOS Backdoor
+* Tactic: Defense Evasion
+* Platform (macOS or Linux): macOS
+* Required Permissions (user, admin): Admin
+* Technique: Hide Artifacts
+* Sub-techniques: Hidden Files and Directories
+* Data Source(s): https://www.welivesecurity.com/2019/04/09/oceanlotus-macos-malware-update/
+* Description: 2019 update on the macOS backdoor
+* Log source: not specified
+* Detection: ESET
+* Detection logic (AND, OR, etc.): not specified
 
