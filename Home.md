@@ -20,7 +20,7 @@ Pull requests should target the **[develop](https://github.com/center-for-threat
 Also, if you contribute any source code, we need you to agree to the following Developer's Certificate of Origin below.
 
 ## Intelligence Contributions
-We are also seeking intelligence contributions, e.g., additional techniques, variations on one already covered, examples of techniques in use, log data, and other technical information. Review our <link TBD> for current Requests for Information.
+We are also seeking intelligence contributions, e.g., additional techniques, variations on one already covered, examples of techniques in use, log data, and other technical information. The pilot for this is our [OceanLotus Contributions](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/OceanLotus-Contributions) page. We are currently focused on macOS and Linux information. Visit that page to contribute.
 
 ## Developer's Certificate of Origin v1.1
 
