@@ -1,5 +1,6 @@
 ## Contributing
 🙏  Thank you for taking the time to contribute! 💌 🙌 
+
 ### Ways to contribute
 1. [Find an issue and fix it](##Find-an-issue-and-fix-it)
 1. [Contribute open-source intelligence information for an Adversary](##Contribute-Open-source-Intelligence-for-an-Adversary)
@@ -9,11 +10,51 @@
 
 We use Github issues to track the following:
 
-* Bug reports, including broken atomic tests
+* Bug reports, including broken emulation procedures
 * New feature requests
 * Requests for updates or changes
 
-View the list of current issues [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues). 
+You are welcome to comment on issues, open new issues, and open pull requests. View the list of current issues [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues). 
+
+Pull requests should target the **[develop](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/develop)** branch of the repository.
+
+Also, if you contribute any source code, we need you to agree to the following Developer's Certificate of Origin below.
+
+#### Bug reports 🐞 
+Reporting issues with emulation procedures:
+* Describe (in detail) what should have happened. Include any supporting information that may be helpful in resolving the issue.
+* Be sure to include any steps to replicate the issue.
+* Provide Caldera version (if applicable) 
+* Provide operating system information of the environment the emulation is executing inside
+
+#### Developer's Certificate of Origin v1.1 🌱 
+
+```
+By making a contribution to this project, I certify that:
+
+(a) The contribution was created in whole or in part by me and I
+    have the right to submit it under the open source license
+    indicated in the file; or
+
+(b) The contribution is based upon previous work that, to the best
+    of my knowledge, is covered under an appropriate open source
+    license and I have the right under that license to submit that
+    work with modifications, whether created in whole or in part
+    by me, under the same open source license (unless I am
+    permitted to submit under a different license), as indicated
+    in the file; or
+
+(c) The contribution was provided directly to me by some other
+    person who certified (a), (b) or (c) and I have not modified
+    it.
+
+(d) I understand and agree that this project and the contribution
+    are public and that a record of the contribution (including all
+    personal information I submit with it, including my sign-off) is
+    maintained indefinitely and may be redistributed consistent with
+    this project or the open source license(s) involved.
+```
+
 
 ## Contribute Open-source Intelligence for an Adversary
 
