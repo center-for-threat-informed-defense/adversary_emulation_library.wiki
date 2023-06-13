@@ -17,13 +17,13 @@ For more information, we have blogs! ✍️
 
 <br/>
 
-## [Getting Started](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/Getting-Started) 📍 
+## [Getting Started](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/Getting-Started) 🗺️  
 Coming Soon! 
 
 ## [Contributing to the Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/wiki/Contributing) 💌 
 A guide to submitting open-source intelligence contributions, bug requests, feature requests, and new emulation plans (or suggestions).
 
-## Frequently asked questions ❓❓ ❓  
+## Frequently asked questions ❓ 
 Coming Soon!
 
 ## Connect with Us  📟  
