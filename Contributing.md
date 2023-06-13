@@ -2,7 +2,7 @@
 :pray: Thank you for taking the time to contribute! :love_letter: :raised_hands:
 ### Ways to contribute
 1. [Find an issue and fix it](##Find-an-issue-and-fix-it)
-1. Contribute open-source intelligence information for an Adversary
+1. [Contribute open-source intelligence information for an Adversary](##Contribute-Open-source-Intelligence-for-an-Adversary)
 1. (Coming soon) Add an adversary emulation plan
 
 ## Find an issue and fix it 🎫 
