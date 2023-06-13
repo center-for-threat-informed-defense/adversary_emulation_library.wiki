@@ -1,17 +1,35 @@
 ## Contributing
-
-### Open-source Intelligence Contribution (OSINT Contribution)
 :pray: Thank you for taking the time to contribute! :love_letter: :raised_hands:
+### Ways to contribute
+1. [Find an issue and fix it](##Find-an-issue-and-fix-it)
+1. Contribute open-source intelligence information for an Adversary
+1. (Coming soon) Add an adversary emulation plan
 
-Only Contributions used in the emulation plan will receive contribution credit 📰 
+## Find an issue and fix it 🎫 
 
-#### To contribute...
-1. Navigate to the Issues tab of the repo
-1. Create a new OSINT Contribution issue
-1. Fill out the information
-1. Add the adversary label to the issue
+We use Github issues to track the following:
 
-We are a small team but we will respond to all issues created. Thank you for your patience with our responses. 
+* Bug reports, including broken atomic tests
+* New feature requests
+* Requests for updates or changes
+
+View the list of current issues [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues). 
+
+## Contribute Open-source Intelligence for an Adversary
+
+This is the first time we have opened this option up publically. A little background...
+
+**Problem** 💔 
+
+Adversary emulation is a specific style of offensive assessment that uses cyber threat intelligence to describe behaviors observed in specific campaigns or malware samples. The InfoSec community has expressed continued interest to support the Adversary Emulation Library through contributing open-source intelligence and analysis of available information. Due the nature of information sharing however, there is a balance between useful for emulation/detection and useful for adversaries to improve tooling. In other words, once you post something publicly, the adversary now knows you are aware of this behavior and can retool. 
+
+**Solution** ❤️‍🩹 
+
+We have deliberated on the best solution to include engage with the community while respecting information sharing boundaries and hope the community will support us and navigate these tricky waters with us. 
+
+Starting with the [OceanLotus](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/oceanLotus) project we encourage community members to contribute open-source intelligence (OSINT) contributions using a new Issue template with an OceanLotus label. The OceanLotus project is currently under development and expected to end in August 2023. Please limit contributions to OceanLotus specifically while we test out this method. 
+
+### Contribution Guidelines
 
 #### Helpful Information :star_struck:
 - RE analysis (i.e. process injection, shared objects, methods of manipulating memory, etc.)
@@ -27,17 +45,31 @@ We are a small team but we will respond to all issues created. Thank you for you
 #### Considerations
 When sharing information please note all information shared on this repo is publicly available. By submitting an issue, you are certifying that you are allowed to share this information and grant all rights to its use to the Center for Threat-Informed Defense. For all source code contributions, ensure you agree with the [Developer's Certificate of Origin](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/blob/master/CONTRIBUTING.md).
 
-### Submit an issue 🎫 
+### Submit an OSINT Contribution
 
-We use Github issues to track the following:
+Use the below process to create an OSINT Contribution or click [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues/new/choose) to create a contribution issue directly
 
-* Bug reports, including broken atomic tests
-* New feature requests
-* Requests for updates or changes
+1. Navigate to the issue tab of the GitHub repo
+1. Create a new issue
+1. Click `Get Started` for the [OSINT Contribution](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues/new/choose) issue type 
+1. Add the OceanLotus label (_right-hand side of the screen_)
+1. Add a title & fill out the form (🙏 _with discernment_)
+1. Click `Submit`! 🥳 
 
-View the list of current issues [here](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/issues). 
+Only Contributions **used** in the emulation plan will receive contribution credit 📰 
 
-### Coming soon..... 🎥 
+We will review and respond directly to your issue with comments, questions, and feedback. Any information we feel should not be shared we will remove from our repo. But we are a small team (_as in we are doing this mostly in our free time_), so please think before submitting. 🤕 
+
+**Our Goal in using this method…**
+* Provide the community a transparent feedback loop on our threat-driven approach
+* Cultivate a community through encouraging and recognizing meaningful contributions accepted into an emulation plan
+* Increase the available resources on technical analysis of these adversaries that empower red teams and detection engineers
+
+
+
+
+
+## Coming soon..... 🎥 
 
 - Open a pull request 
 - Designing Emulation plans
@@ -47,4 +79,4 @@ View the list of current issues [here](https://github.com/center-for-threat-info
      - Testing
 
 
-NOTE: We are working on what this process looks like, please check back regularly here to see what's changed. Also, we would 😻 feedback on what we are doing well and what could be less painful 🧯. 
+NOTE: We are actively working on different ways to contribute to our repo and what this process looks like. Please check back regularly here to see what's changed. Also, we would 😻 feedback on what we are doing well and what could be less painful 🧯. 
