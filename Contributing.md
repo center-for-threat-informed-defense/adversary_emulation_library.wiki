@@ -58,7 +58,7 @@ By making a contribution to this project, I certify that:
 
 ## Contribute Open-source Intelligence for an Adversary
 
-This is the first time we have opened this option up publically. A little background...
+This is the first time we have opened this option up publicly. A little background...
 
 **Problem** 💔 
 
@@ -76,7 +76,7 @@ We are testing this process specifically for OceanLotus, a **macOS & Linux** emu
 
 Here is what we are looking for...
 * macOS implant analysis
-* Linux implant analysis (Rota Jakiro - specifically information on shared object usage)
+* Linux implant analysis (RotaJakiro - specifically information on shared object usage)
 * Methods of lateral movement on these platforms
 
 
