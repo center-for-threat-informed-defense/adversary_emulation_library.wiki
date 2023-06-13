@@ -1,5 +1,5 @@
 ## Contributing
-:pray: Thank you for taking the time to contribute! :love_letter: :raised_hands:
+🙏  Thank you for taking the time to contribute! 💌 🙌 
 ### Ways to contribute
 1. [Find an issue and fix it](##Find-an-issue-and-fix-it)
 1. [Contribute open-source intelligence information for an Adversary](##Contribute-Open-source-Intelligence-for-an-Adversary)
@@ -31,7 +31,7 @@ Starting with the [OceanLotus](https://github.com/center-for-threat-informed-def
 
 ### Contribution Guidelines
 
-#### Helpful Information :star_struck:
+#### Helpful Information 🤩 
 - RE analysis (i.e. process injection, shared objects, methods of manipulating memory, etc.)
 - Proof of concept code (i.e. code creating C2 communications packets based on cited OSINT)
 - log files
@@ -39,7 +39,7 @@ Starting with the [OceanLotus](https://github.com/center-for-threat-informed-def
 - specific MITRE ATT&CK procedures (i.e. methods of lateral movement)
 - unique technical patterns i.e. repeat behaviors in attacker life cycles across campaigns 
 
-#### Not as Helpful Information :unamused:
+#### Not as Helpful Information 😒 
 - A list of general articles found via a google search 🌐 
 
 #### Considerations
