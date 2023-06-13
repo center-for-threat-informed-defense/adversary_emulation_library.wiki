@@ -1,6 +1,6 @@
 # Adversary Emulation Library 📚 
 
-Using real-world adversaries, the [Center for Threat-Informed Defense (Center)](https://ctid.mitre-engenuity.org/) maintains this library of adversary emulation plans mapped to [MITRE ATT&CK](https://attack.mitre.org) techniques. The goals of these emulations plans are to enable organizations to evaluate their defensive capabilities and provide red teams a template to emulate adversaries. 
+Adversary emulation is a specific style of offensive assessment that uses cyber threat intelligence to describe behaviors observed in specific campaigns or malware samples. Using real-world adversaries, the [Center for Threat-Informed Defense (Center)](https://ctid.mitre-engenuity.org/) maintains this library of adversary emulation plans and maps them to [MITRE ATT&CK](https://attack.mitre.org) techniques. The goals of these emulations plans are to enable organizations to evaluate their defensive capabilities and provide red teams a template to emulate adversaries. 
 
 <br/>
 
