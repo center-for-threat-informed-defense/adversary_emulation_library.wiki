@@ -31,6 +31,14 @@ Starting with the [OceanLotus](https://github.com/center-for-threat-informed-def
 
 ### Contribution Guidelines
 
+We are testing this process specifically for OceanLotus, a **macOS & Linux** emulation plan. 
+
+Here is what we are looking for...
+* macOS implant analysis
+* Linux implant analysis (Rota Jakiro - specifically information on shared object usage)
+* Methods of lateral movement on these platforms
+
+
 #### Helpful Information 🤩 
 - RE analysis (i.e. process injection, shared objects, methods of manipulating memory, etc.)
 - Proof of concept code (i.e. code creating C2 communications packets based on cited OSINT)
