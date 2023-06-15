@@ -107,16 +107,12 @@ Use the below process to create an OSINT Contribution or click [here](https://gi
 
 Only Contributions **used** in the emulation plan will receive contribution credit 📰 
 
-We will review and respond directly to your issue with comments, questions, and feedback. Any information we feel should not be shared we will remove from our repo. But we are a small team (_as in we are doing this mostly in our free time_), so please think before submitting. 🤕 
+We will review and respond directly to your issue with comments, questions, and feedback. Any information we feel should not be shared we will remove from our repo. But we are a small team, so please think before submitting. 🤕 
 
 **Our Goal in using this method…**
 * Provide the community a transparent feedback loop on our threat-driven approach
 * Cultivate a community through encouraging and recognizing meaningful contributions accepted into an emulation plan
 * Increase the available resources on technical analysis of these adversaries that empower red teams and detection engineers
-
-
-
-
 
 ## Coming soon..... 🎥 
 
