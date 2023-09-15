@@ -29,7 +29,7 @@ Coming Soon!
 ## Connect with Us  📟  
 We 💖 feedback! Let us know how using the Adversary Emulation Library has helped you and any snags that you encountered along the way. 
 
-📧 Email: [ctid@mitre-engenuity.org](mailto:evals@mitre-engenuity.org)
+📧 Email: [ctid@mitre-engenuity.org](mailto:ctid@mitre-engenuity.org)
 
 🐦 Twitter: https://twitter.com/MITREengenuity
 
